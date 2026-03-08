@@ -1,0 +1,8 @@
+backend/analyzer/__pycache__
+backend/api/__pycache__
+backend/api/migrations
+backend/executor/__pycache__
+backend/os_playground/__pycache__
+__pycache__/
+backend/.env.example
+frontend/.env.local.example
